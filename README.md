@@ -8,7 +8,7 @@ Course Overview
 
 This repository showcases my coursework and projects from CS 305: Software Security. Throughout this course, I developed practical experience identifying software vulnerabilities, implementing security measures, and applying industry-standard secure coding practices to Java applications.
 
-Skills Demonstrated
+Skills Demonstrated:
 
 Secure Java development
 
